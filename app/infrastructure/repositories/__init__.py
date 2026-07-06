@@ -1,0 +1,3 @@
+from app.infrastructure.repositories.user_repository import UserRepository
+from app.infrastructure.repositories.medical_repository import MedicalRepository
+from app.infrastructure.repositories.financial_repository import FinancialRepository
